@@ -36,6 +36,21 @@
 
 | Project | Description | Tech | Demo |
 |---|---|---|---|
+| [oqtepa-lavash](https://github.com/DevShohruhmirzo/oqtepa-lavash) | Full stack fast-food site: catalogue, cart, auth with JWT, image upload | React, Redux, Node.js, Express, MongoDB | — |
+| [mern-products-app](https://github.com/DevShohruhmirzo/mern-products-app) | Product manager with full CRUD REST API and Joi validation | React, Vite, Express, MongoDB | — |
+| [online-exam-system](https://github.com/DevShohruhmirzo/online-exam-system) | Online testing platform with subjects, results and admin endpoint | React, Express, MongoDB | — |
+| [target-tranzaksiya](https://github.com/DevShohruhmirzo/target-tranzaksiya) | Real-time product manager with add & delete and toast notifications | React, Firebase Firestore | [Live](https://target-tranzaksiya.vercel.app) |
+| [quizzEnglish](https://github.com/DevShohruhmirzo/quizzEnglish) | Quiz app with topics, scoring and results (Frontend Mentor challenge) | React, React Router, Vite | [Live](https://quizz-english.vercel.app) |
+| [uzmm-marketplace](https://github.com/DevShohruhmirzo/uzmm-marketplace) | E-commerce marketplace UI with cart and favourites | React, Redux, Swiper | — |
+| [nevrologiya-clinic](https://github.com/DevShohruhmirzo/nevrologiya-clinic) | Multilingual (UZ/RU/EN) medical clinic website | React, i18next | — |
+| [justRobotics](https://github.com/DevShohruhmirzo/justRobotics) | Landing page for a robotics & programming school | React, Vite, Swiper | — |
+| [firebase-auth-app](https://github.com/DevShohruhmirzo/firebase-auth-app) | Sign up & login with Firebase Auth and custom hooks | React, Firebase | — |
+| [quiz-app](https://github.com/DevShohruhmirzo/quiz-app) | Interactive quiz with answer review and confetti | React, React Router | — |
+| [react-portfolio](https://github.com/DevShohruhmirzo/react-portfolio) | Personal portfolio: about, resume, works, blog, contact | React, Material UI | — |
+| [google-sign-in](https://github.com/DevShohruhmirzo/google-sign-in) | Google sign-in example with Firebase Authentication | React, Firebase | — |
+| [BurgerKing](https://github.com/DevShohruhmirzo/BurgerKing) | Burger King–inspired restaurant landing page layout | HTML, CSS | — |
+
+---|---|---|---|
 | [quizzEnglish](https://github.com/DevShohruhmirzo/quizzEnglish) | Frontend quiz app with multiple topics, scoring and results page (Frontend Mentor challenge) | React, React Router, Vite | [Live](https://quizz-english.vercel.app) |
 | [target-tranzaksiya](https://github.com/DevShohruhmirzo/target-tranzaksiya) | Real-time product manager with add & delete and toast notifications | React, Firebase Firestore, Vite | [Live](https://target-tranzaksiya.vercel.app) |
 | [BurgerKing](https://github.com/DevShohruhmirzo/BurgerKing) | Burger King–inspired restaurant landing page layout | HTML, CSS | — |
