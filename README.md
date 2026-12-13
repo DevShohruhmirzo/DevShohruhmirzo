@@ -50,11 +50,6 @@
 | [google-sign-in](https://github.com/DevShohruhmirzo/google-sign-in) | Google sign-in example with Firebase Authentication | React, Firebase | — |
 | [BurgerKing](https://github.com/DevShohruhmirzo/BurgerKing) | Burger King–inspired restaurant landing page layout | HTML, CSS | — |
 
----|---|---|---|
-| [quizzEnglish](https://github.com/DevShohruhmirzo/quizzEnglish) | Frontend quiz app with multiple topics, scoring and results page (Frontend Mentor challenge) | React, React Router, Vite | [Live](https://quizz-english.vercel.app) |
-| [target-tranzaksiya](https://github.com/DevShohruhmirzo/target-tranzaksiya) | Real-time product manager with add & delete and toast notifications | React, Firebase Firestore, Vite | [Live](https://target-tranzaksiya.vercel.app) |
-| [BurgerKing](https://github.com/DevShohruhmirzo/BurgerKing) | Burger King–inspired restaurant landing page layout | HTML, CSS | — |
-
 ---
 
 ### 📊 GitHub Stats
