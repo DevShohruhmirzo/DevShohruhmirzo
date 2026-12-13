@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://shohruhmirzo.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6D5DFC?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:shohruhmirzonumonjonov@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://t.me/Shohruhmirzo03"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
   <a href="https://instagram.com/shohruhmirzo_dev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
@@ -18,6 +19,7 @@
 - 💻 Full Stack Developer building modern, responsive web applications
 - 🔭 Working with React on the frontend and Node.js, Express & MongoDB on the backend
 - 🌱 Constantly learning and improving my skills
+- 🌐 Portfolio: **[shohruhmirzo.vercel.app](https://shohruhmirzo.vercel.app)**
 - 📍 Based in Chilonzor, Tashkent, Uzbekistan
 - 📫 Reach me at **shohruhmirzonumonjonov@gmail.com** or on Telegram **@Shohruhmirzo03**
 - 🤝 Open to collaboration and new opportunities
