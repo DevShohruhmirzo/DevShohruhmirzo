@@ -34,12 +34,11 @@
 
 ### 🚀 Featured Projects
 
-| Project | Description | Tech |
-|---|---|---|
-| [quizzEnglish](https://github.com/DevShohruhmirzo/quizzEnglish) | Frontend quiz app with multiple topics, scoring and results page (Frontend Mentor challenge) | React, React Router, Vite |
-| [target-tranzaksiya](https://github.com/DevShohruhmirzo/target-tranzaksiya) | Real-time product/transaction manager with add & delete and toast notifications | React, Firebase Firestore, Vite |
-| [BurgerKing](https://github.com/DevShohruhmirzo/BurgerKing) | Burger King–inspired restaurant landing page | HTML, CSS, JavaScript |
-| [susambil](https://github.com/DevShohruhmirzo/susambil) | Responsive website layout | HTML, CSS |
+| Project | Description | Tech | Demo |
+|---|---|---|---|
+| [quizzEnglish](https://github.com/DevShohruhmirzo/quizzEnglish) | Frontend quiz app with multiple topics, scoring and results page (Frontend Mentor challenge) | React, React Router, Vite | [Live](https://quizz-english.vercel.app) |
+| [target-tranzaksiya](https://github.com/DevShohruhmirzo/target-tranzaksiya) | Real-time product manager with add & delete and toast notifications | React, Firebase Firestore, Vite | [Live](https://target-tranzaksiya.vercel.app) |
+| [BurgerKing](https://github.com/DevShohruhmirzo/BurgerKing) | Burger King–inspired restaurant landing page layout | HTML, CSS | — |
 
 ---
 
